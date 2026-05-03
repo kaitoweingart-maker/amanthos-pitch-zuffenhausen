@@ -179,8 +179,10 @@ radial-gradient(ellipse at 70% 80%,rgba(139,26,26,.06) 0%,transparent 60%);z-ind
 .pro-item{background:rgba(39,174,96,.08);border-left:3px solid #27ae60;color:var(--text-light)}
 .con-item{background:rgba(243,156,18,.08);border-left:3px solid #f39c12;color:var(--text-light)}
 .scenario-ref{font-size:12px;color:var(--text-light);padding:12px 16px;background:rgba(13,27,42,.5);border-radius:6px;font-style:italic}
-/* ===== POTENZIALANALYSE ===== */
-#sollmiete{background:var(--primary)}
+/* ===== SZENARIO DETAIL SECTIONS ===== */
+#szenario-a{background:var(--primary)}
+#szenario-b{background:var(--gradient-dark)}
+#szenario-c{background:var(--primary)}
 /* ===== PROVISION & HONORAR ===== */
 #honorar{background:var(--gradient-dark)}
 /* ===== VERKAUFSPROZESS ===== */
@@ -207,8 +209,8 @@ radial-gradient(ellipse at 70% 80%,rgba(139,26,26,.06) 0%,transparent 60%);z-ind
   .stats-bar{grid-template-columns:repeat(2,1fr)}
   .scenario-pros-cons{grid-template-columns:1fr}
   .insight-grid{grid-template-columns:1fr}
-  .sollmiete-grid{grid-template-columns:1fr !important}
   .honorar-examples-grid{grid-template-columns:repeat(2,1fr) !important}
+  #szenario-a .section-inner > .fade-in > div:first-child{grid-template-columns:1fr !important}
 }
 @media(max-width:768px){
   section{padding:40px 20px}
@@ -238,9 +240,10 @@ radial-gradient(ellipse at 70% 80%,rgba(139,26,26,.06) 0%,transparent 60%);z-ind
   <button class="nav-dot" data-target="trackrecord"><span class="dot-label">Track Record</span></button>
   <button class="nav-dot" data-target="objekt"><span class="dot-label">Das Objekt</span></button>
   <button class="nav-dot" data-target="mieter"><span class="dot-label">Mieterliste</span></button>
-  <button class="nav-dot" data-target="sollmiete"><span class="dot-label">Potenzialanalyse</span></button>
-  <button class="nav-dot" data-target="markt"><span class="dot-label">Marktanalyse</span></button>
   <button class="nav-dot" data-target="szenarien"><span class="dot-label">Szenarioanalyse</span></button>
+  <button class="nav-dot" data-target="szenario-a"><span class="dot-label">Szenario A</span></button>
+  <button class="nav-dot" data-target="szenario-b"><span class="dot-label">Szenario B</span></button>
+  <button class="nav-dot" data-target="szenario-c"><span class="dot-label">Szenario C</span></button>
   <button class="nav-dot" data-target="prozess"><span class="dot-label">Verkaufsprozess</span></button>
   <button class="nav-dot" data-target="honorar"><span class="dot-label">Provision & Honorar</span></button>
 </nav>
@@ -266,7 +269,7 @@ radial-gradient(ellipse at 70% 80%,rgba(139,26,26,.06) 0%,transparent 60%);z-ind
       </div>
       <div class="stat-item">
         <div class="stat-value">370 T&euro;</div>
-        <div class="stat-label">Jahresnettomiete IST</div>
+        <div class="stat-label">Jahresnettokaltmiete IST</div>
       </div>
       <div class="stat-item">
         <div class="stat-value">21.150 m&sup2;</div>
@@ -377,9 +380,9 @@ radial-gradient(ellipse at 70% 80%,rgba(139,26,26,.06) 0%,transparent 60%);z-ind
       <div class="ref-card fade-in delay-3">
         <div class="location-tag">Stuttgart-Feuerbach</div>
         <h4>Siemensquartier &ndash; Borsigstr. 5&ndash;11</h4>
-        <p class="desc">Innerstädtisches Entwicklungsgrundstück GI Feuerbach, bis zu 60.000 m&sup2; BGF realisierbar, Gebäudehöhe bis 35 m. Grundstück ~11.000 m&sup2;, verkauft 2021 an Miras für EUR 11 Mio. Vergleichbar mit ALDI-Grundstück aber bessere Lage.</p>
-        <p class="metrics" style="font-weight:600;color:var(--white)">~11 Mio. &euro; Transaktionswert &middot; Käufer: Miras (2021) / HERECON (2026)</p>
-        <div class="buyer"><strong>Käufer:</strong> Miras (2021) / HERECON (2026)</div>
+        <p class="desc">Innerstädtisches Entwicklungsgrundstück GI Feuerbach, bis zu 60.000 m&sup2; BGF realisierbar, Gebäudehöhe bis 35 m. Grundstück ~11.000 m&sup2;, verkauft 2021 an privaten Investor für EUR 11 Mio. Vergleichbar mit ALDI-Grundstück aber bessere Lage.</p>
+        <p class="metrics" style="font-weight:600;color:var(--white)">~11 Mio. &euro; Transaktionswert &middot; Käufer: Privater Investor / Family Office (2021)</p>
+        <div class="buyer"><strong>Käufer:</strong> Privater Investor / Family Office (2021)</div>
       </div>
     </div>
 
@@ -435,7 +438,8 @@ radial-gradient(ellipse at 70% 80%,rgba(139,26,26,.06) 0%,transparent 60%);z-ind
           <tr><td>Bebaubarkeit</td><td>Bis zu 5 Vollgeschosse</td></tr>
           <tr><td>GRZ / GFZ</td><td>GRZ 0,7 (8.225 m&sup2;) / GFZ 1,8 (21.150 m&sup2;)</td></tr>
           <tr><td>Eigentümer</td><td>ALDI SÜD Projektentwicklung GmbH &amp; Co. KG</td></tr>
-          <tr><td>JNKM (aktiv)</td><td>ca. 370.206 &euro;/Jahr</td></tr>
+          <tr><td>Jahresnettokaltmiete IST</td><td>ca. 370.206 &euro;/Jahr</td></tr>
+          <tr><td>Jahresnettokaltmiete SOLL</td><td>ca. 700.000 &euro;</td></tr>
           <tr><td>Transaktionsart</td><td>Asset Deal</td></tr>
           <tr><td>Bodenrichtwert (GE)</td><td>ca. 1.000 &euro;/m&sup2;</td></tr>
         </table>
@@ -474,6 +478,8 @@ radial-gradient(ellipse at 70% 80%,rgba(139,26,26,.06) 0%,transparent 60%);z-ind
             <th>Vertragsende</th>
             <th>Status</th>
             <th style="text-align:right">Miete p.a.</th>
+            <th style="text-align:right">Miete p.m.</th>
+            <th style="text-align:right">&euro;/m&sup2;</th>
           </tr>
         </thead>
         <tbody>
@@ -483,6 +489,8 @@ radial-gradient(ellipse at 70% 80%,rgba(139,26,26,.06) 0%,transparent 60%);z-ind
             <td>31.12.2028</td>
             <td><span class="status-badge status-aktiv">Aktiv</span></td>
             <td style="text-align:right;color:var(--white)">57.592 &euro;</td>
+            <td style="text-align:right;color:var(--white)">4.800 &euro;</td>
+            <td style="text-align:right;color:var(--white)">4,80</td>
           </tr>
           <tr>
             <td style="color:var(--white);font-weight:500">Reiff Reifen &amp; Autotechnik</td>
@@ -490,6 +498,8 @@ radial-gradient(ellipse at 70% 80%,rgba(139,26,26,.06) 0%,transparent 60%);z-ind
             <td>31.08.2029</td>
             <td><span class="status-badge status-aktiv">Aktiv</span></td>
             <td style="text-align:right;color:var(--white)">77.119 &euro;</td>
+            <td style="text-align:right;color:var(--white)">6.426 &euro;</td>
+            <td style="text-align:right;color:var(--white)">6,80</td>
           </tr>
           <tr>
             <td style="color:var(--white);font-weight:500">EMobG Services Germany GmbH</td>
@@ -497,6 +507,8 @@ radial-gradient(ellipse at 70% 80%,rgba(139,26,26,.06) 0%,transparent 60%);z-ind
             <td>31.07.2027</td>
             <td><span class="status-badge status-aktiv">Aktiv</span></td>
             <td style="text-align:right;color:var(--white)">50.820 &euro;</td>
+            <td style="text-align:right;color:var(--white)">4.235 &euro;</td>
+            <td style="text-align:right;color:var(--white)">30,00</td>
           </tr>
           <tr>
             <td style="color:var(--white);font-weight:500">S-T-U Abschleppdienst</td>
@@ -504,6 +516,8 @@ radial-gradient(ellipse at 70% 80%,rgba(139,26,26,.06) 0%,transparent 60%);z-ind
             <td>Unbefristet</td>
             <td><span class="status-badge status-unbefr">Unbefr.</span></td>
             <td style="text-align:right;color:var(--white)">55.075 &euro;</td>
+            <td style="text-align:right;color:var(--white)">4.589 &euro;</td>
+            <td style="text-align:right;color:var(--white)">12,80</td>
           </tr>
           <tr>
             <td style="color:var(--white);font-weight:500">Lady Fitness Kette</td>
@@ -511,13 +525,17 @@ radial-gradient(ellipse at 70% 80%,rgba(139,26,26,.06) 0%,transparent 60%);z-ind
             <td>31.12.2036</td>
             <td><span class="status-badge status-langfr">Langfr.</span></td>
             <td style="text-align:right;color:var(--white)">129.600 &euro;</td>
+            <td style="text-align:right;color:var(--white)">10.800 &euro;</td>
+            <td style="text-align:right;color:var(--white)">4,73</td>
           </tr>
           <tr>
             <td style="color:var(--white);font-weight:500">BUG Rohrreinigung GmbH</td>
             <td>860 m&sup2;</td>
             <td>Gek. 30.09.2026</td>
-            <td><span class="status-badge status-auslauft">Ausläuft</span></td>
+            <td><span class="status-badge status-auslauft">Gekündigt</span></td>
             <td style="text-align:right;color:var(--text-light)">(88.643 &euro;)</td>
+            <td style="text-align:right;color:var(--text-light)">7.386 &euro;</td>
+            <td style="text-align:right;color:var(--text-light)">8,50</td>
           </tr>
           <tr>
             <td style="color:var(--text-light)">Leerstand (ehem. Agility)</td>
@@ -525,6 +543,8 @@ radial-gradient(ellipse at 70% 80%,rgba(139,26,26,.06) 0%,transparent 60%);z-ind
             <td>&ndash;</td>
             <td><span class="status-badge status-leerstand">Leerstand</span></td>
             <td style="text-align:right;color:var(--text-light)">0 &euro;</td>
+            <td style="text-align:right;color:var(--text-light)">&ndash;</td>
+            <td style="text-align:right;color:var(--text-light)">&ndash;</td>
           </tr>
         </tbody>
       </table>
@@ -541,128 +561,7 @@ radial-gradient(ellipse at 70% 80%,rgba(139,26,26,.06) 0%,transparent 60%);z-ind
   </div>
 </section>
 
-<!-- ==================== SECTION 5B: POTENZIALANALYSE ==================== -->
-<section id="sollmiete">
-  <div class="section-inner">
-    <div class="section-label fade-in">POTENZIALANALYSE</div>
-    <h2 style="font-size:28px;margin-bottom:32px" class="fade-in">Soll-Mietpotenzial nach Vollvermietung</h2>
 
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-bottom:32px" class="sollmiete-grid">
-      <!-- IST -->
-      <div class="fade-left">
-        <div style="background:var(--card-bg);border-radius:12px;padding:28px;border:1px solid rgba(170,187,200,.08)">
-          <h3 style="font-size:20px;margin-bottom:20px;color:var(--text-light)">IST-Situation</h3>
-          <table class="data-table">
-            <tr><td>Aktive JNKM</td><td style="color:var(--accent);font-weight:700">370.206 &euro;/Jahr</td></tr>
-            <tr><td>BUG Rohrreinigung<br><span style="font-size:11px;color:var(--accent)">(gek&uuml;ndigt 09/2026)</span></td><td>88.643 &euro;</td></tr>
-            <tr><td>Agility Leerstand</td><td>0 &euro;</td></tr>
-          </table>
-        </div>
-      </div>
-      <!-- SOLL -->
-      <div class="fade-right">
-        <div style="background:var(--card-bg);border-radius:12px;padding:28px;border:1px solid rgba(192,57,43,.25)">
-          <h3 style="font-size:20px;margin-bottom:20px;color:var(--white)">SOLL nach Neuvermietung</h3>
-          <table class="data-table">
-            <tr><td>Disponible Fl&auml;che</td><td>2.337 m&sup2;</td></tr>
-            <tr><td style="font-size:12px">BUG 860 m&sup2; + Agility 1.115 m&sup2; + Freifl&auml;che 362 m&sup2;</td><td></td></tr>
-            <tr><td>Marktmiete GE Zuffenhausen</td><td>6,00&ndash;8,00 &euro;/m&sup2;/Mt.</td></tr>
-            <tr><td>Potenzielle Zusatzmiete</td><td style="color:var(--white);font-weight:600">~168.000&ndash;224.000 &euro;/Jahr</td></tr>
-            <tr><td>SOLL JNKM Vollvermietung</td><td style="color:var(--accent);font-weight:700">ca. 450.000&ndash;506.000 &euro;/Jahr</td></tr>
-          </table>
-        </div>
-      </div>
-    </div>
-
-    <!-- Uplift Visual -->
-    <div class="fade-in" style="background:linear-gradient(135deg,rgba(192,57,43,.12),rgba(139,26,26,.12));border:1px solid rgba(192,57,43,.3);border-radius:12px;padding:32px;text-align:center;margin-bottom:24px">
-      <div style="display:flex;align-items:center;justify-content:center;gap:24px;flex-wrap:wrap">
-        <div>
-          <div style="font-size:13px;color:var(--text-light);text-transform:uppercase;letter-spacing:2px;margin-bottom:6px">IST</div>
-          <div style="font-family:'Playfair Display',serif;font-size:32px;font-weight:700;color:var(--text-light)">370.206 &euro;</div>
-        </div>
-        <div style="font-size:36px;color:var(--accent)">&rarr;</div>
-        <div>
-          <div style="font-size:13px;color:var(--accent);text-transform:uppercase;letter-spacing:2px;margin-bottom:6px">SOLL</div>
-          <div style="font-family:'Playfair Display',serif;font-size:32px;font-weight:700;color:var(--white)">~506.000 &euro;</div>
-        </div>
-        <div style="background:var(--accent);color:var(--white);padding:10px 20px;border-radius:8px;font-family:'Playfair Display',serif;font-size:28px;font-weight:700">+37 %</div>
-      </div>
-      <p style="margin-top:16px;font-size:14px;color:var(--white);font-weight:500">Uplift bei marktgerechter Vollvermietung</p>
-    </div>
-
-    <div class="fade-in" style="font-size:13px;color:var(--text-light);line-height:1.7;padding:16px;background:rgba(243,156,18,.08);border-radius:8px;border-left:3px solid #f39c12">
-      <strong>Hinweis:</strong> Mietpotenzial bei marktgerechter Neuvermietung der freiwerdenden und leerstehenden Fl&auml;chen. Konservative Annahme basierend auf vergleichbaren GE-Standorten in Stuttgart-Nord.
-    </div>
-  </div>
-</section>
-
-<!-- ==================== SECTION 6: MARKTANALYSE ==================== -->
-<section id="markt">
-  <div class="section-inner">
-    <div class="section-label fade-in">MARKTANALYSE &middot; TRANSAKTIONEN</div>
-    <h2 style="font-size:28px;margin-bottom:32px" class="fade-in">Vergleichstransaktionen &amp; Marktausblick</h2>
-
-    <div class="fade-in" style="overflow-x:auto;margin-bottom:40px">
-      <table class="markt-table">
-        <thead>
-          <tr>
-            <th>Objekt</th>
-            <th>Beschreibung</th>
-            <th>Kategorie</th>
-            <th>Jahr</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr class="highlight-row">
-            <td><strong>HERECON &ndash; Grundstücksverkauf Stuttgart</strong></td>
-            <td><strong>Amanthos-Referenz:</strong> 19.000 m&sup2; BGF, ~276 &euro;/m&sup2; BGF erzielt. Direkter Preisbenchmark.</td>
-            <td><strong>Entwicklung</strong></td>
-            <td><strong>Jan 2026</strong></td>
-          </tr>
-          <tr>
-            <td>Geschäftshaus Calwer Str./Kronprinzstr.</td>
-            <td>Größter Deal Stuttgart 2025 (Colliers)</td>
-            <td>Mixed-Use</td>
-            <td>2025</td>
-          </tr>
-          <tr>
-            <td>Bürogebäude Konnection &ndash; Innenstadt</td>
-            <td>Erwerb durch internationalen Investor &ndash; Treiber H1 2025</td>
-            <td>Büro/Core</td>
-            <td>2025</td>
-          </tr>
-          <tr>
-            <td>Gewerbliche Bauplätze Stuttgart</td>
-            <td>Nur 3 Verkäufe p.a. &ndash; historisch niedrigster Wert seit 40 Jahren</td>
-            <td>3 Deals p.a.</td>
-            <td>2024/25</td>
-          </tr>
-          <tr>
-            <td>Grundstück Bad Cannstatt (~9.100 m&sup2;)</td>
-            <td>SRE von Wunschhaus Living GmbH &ndash; vergleichbare Grundstücksgröße</td>
-            <td>Entwicklung</td>
-            <td>2024</td>
-          </tr>
-          <tr>
-            <td>Bauknecht Business Park &ndash; Quantum Fonds</td>
-            <td>Größte Logistiktransaktion Stuttgart 2023</td>
-            <td>Logistik/Core</td>
-            <td>2023</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-
-    <h3 class="ausblick-heading fade-in">Ausblick <span>2026</span></h3>
-    <div class="insight-grid fade-in">
-      <div class="insight-box">BNP Paribas &amp; Colliers erwarten <strong>breitere Dealbasis 2026</strong> &ndash; institutionelle Investoren kehren zurück.</div>
-      <div class="insight-box">Private Investoren &amp; Family Offices waren 2025 <strong>dominante Käufergruppe</strong> in Stuttgart.</div>
-      <div class="insight-box">Nur <strong>3 gewerbliche Bauplatzverkäufe p.a.</strong> 2024/25: ALDI-Grundstück als eine der wenigen Großflächen ideal positioniert.</div>
-      <div class="insight-box">Kapitalherkunft Stuttgart 2024: <strong>42 % international</strong> &ndash; deutlicher Anstieg von 9 % in 2023.</div>
-    </div>
-  </div>
-</section>
 
 <!-- ==================== SECTION 7: SZENARIOANALYSE ==================== -->
 <section id="szenarien">
@@ -673,8 +572,8 @@ radial-gradient(ellipse at 70% 80%,rgba(139,26,26,.06) 0%,transparent 60%);z-ind
     <div class="scenario-tabs fade-in" id="scenarioTabs">
       <div class="scenario-tab active" data-scenario="a">Szenario A: Bestandshalter</div>
       <div class="scenario-tab recommended" data-scenario="b">Szenario B: Entwickler</div>
-      <div class="scenario-tab" data-scenario="c">Szenario C: Eigennutzer</div>
-      <div class="scenario-tab" data-scenario="d">Szenario D: Mixed-Use</div>
+      <div class="scenario-tab" data-scenario="c">Szenario C: Aufteilung</div>
+      <div class="scenario-tab" data-scenario="d">Szenario D: Eigennutzer</div>
     </div>
 
     <!-- Scenario A -->
@@ -682,21 +581,20 @@ radial-gradient(ellipse at 70% 80%,rgba(139,26,26,.06) 0%,transparent 60%);z-ind
       <div class="scenario-panel fade-in">
         <div class="scenario-header">
           <div>
-            <h3 style="font-size:22px;margin-bottom:8px">Bestandshalter / Business Park</h3>
+            <h3 style="font-size:22px;margin-bottom:8px">Bestandshalter / Cashflow-Investor</h3>
             <div class="scenario-yield">Yield: 6,5&ndash;7,0 %</div>
           </div>
-          <div class="scenario-price">5&ndash;6 Mio. &euro;</div>
+          <div class="scenario-price">10&ndash;11 Mio. &euro;</div>
         </div>
-        <p class="scenario-desc">Haltendauer 8&ndash;15 J., Neuvermietung der freiwerdenden Flächen (BUG + Agility). Sofortiger Cashflow aus laufenden Mietverträgen.</p>
+        <p class="scenario-desc">Haltedauer 8&ndash;15 J., Neuvermietung freiwerdender Flächen, Steigerung Cashflow von 370k auf 650&ndash;730k &euro;. BRW ca. 900&ndash;950 &euro;/m&sup2; (GE Zuffenhausen).</p>
         <div class="scenario-profile">
           <div class="profile-label">Käuferprofil</div>
-          <div class="profile-list">Family Office &middot; Privatinvestor &middot; Business Park Betreiber (z.B. WALTER AG, Wien) &middot; Stiftung</div>
+          <div class="profile-list">Family Office &middot; Privatinvestoren &middot; Business Park (WALTER AG Wien, Sirius) &middot; Stiftungen</div>
         </div>
         <div class="scenario-pros-cons">
           <div class="pro-item">&#10003; <strong>Vorteil:</strong> Wenig Bedingungen, direkter Cashflow, schnelles Closing</div>
           <div class="con-item">&#9888; <strong>Nachteil:</strong> Geringeres Pricing aufgrund Yield-Erwartungen</div>
         </div>
-        <div class="scenario-ref">Bodenrichtwert-Referenz: ca. 1.000 &euro;/m&sup2; (GE Zuffenhausen)</div>
       </div>
     </div>
 
@@ -705,15 +603,15 @@ radial-gradient(ellipse at 70% 80%,rgba(139,26,26,.06) 0%,transparent 60%);z-ind
       <div class="scenario-panel fade-in" style="border-color:rgba(192,57,43,.3)">
         <div class="scenario-header">
           <div>
-            <h3 style="font-size:22px;margin-bottom:8px">Entwickler / PE-Investor <span style="color:var(--accent);font-size:14px;font-family:'Inter',sans-serif">EMPFOHLEN</span></h3>
+            <h3 style="font-size:22px;margin-bottom:8px">Projektentwickler / Developer <span style="color:var(--accent);font-size:14px;font-family:'Inter',sans-serif">EMPFOHLEN</span></h3>
             <div class="scenario-yield">Yield: 15&ndash;25 % IRR</div>
           </div>
-          <div class="scenario-price">9&ndash;12 Mio. &euro;</div>
+          <div class="scenario-price">12&ndash;13 Mio. &euro;</div>
         </div>
-        <p class="scenario-desc">Abriss/Neubau Light-Industrial / Urban-Industrial. Bis zu 21.150 m&sup2; BGF (GFZ 1,8). HERECON-Benchmark: ~276 &euro;/m&sup2; BGF (Jan 2026). Auch Private Equity Investoren aus dem Industrie-/Logistikbereich mit vorgeschlagenem Projektentwickler. Planungsrecht gegeben. Institutionelles Kapital wird ins Development gebracht.</p>
+        <p class="scenario-desc">Abriss/Neubau Light-Industrial. Max. 21.150 m&sup2; BGF. Neue Flächenkonzepte + Ankermieter Freizeit/Fitness. Stuttgarter Liste konform.</p>
         <div class="scenario-profile">
           <div class="profile-label">Käuferprofil</div>
-          <div class="profile-list">Projektentwickler (z.B. HERECON) &middot; PE-Investor Industrie/Logistik &middot; Bauträger &middot; Industriepark-Betreiber</div>
+          <div class="profile-list">Projektentwickler (HERECON) &middot; PE-Investor Industrie/Logistik &middot; Bauträger &middot; Industriepark-Betreiber</div>
         </div>
         <div class="scenario-pros-cons">
           <div class="pro-item">&#10003; <strong>Vorteil:</strong> Höchstes Pricing, Benchmark HERECON, B27-Sichtbarkeit, institutionelles Kapital</div>
@@ -727,19 +625,19 @@ radial-gradient(ellipse at 70% 80%,rgba(139,26,26,.06) 0%,transparent 60%);z-ind
       <div class="scenario-panel fade-in">
         <div class="scenario-header">
           <div>
-            <h3 style="font-size:22px;margin-bottom:8px">Eigennutzer</h3>
-            <div class="scenario-yield">Yield: Strategisch / nicht renditegetrieben</div>
+            <h3 style="font-size:22px;margin-bottom:8px">Aufteilung Grundstück</h3>
+            <div class="scenario-yield">Strategisch (kein Yield)</div>
           </div>
-          <div class="scenario-price">6&ndash;8 Mio. &euro;</div>
+          <div class="scenario-price">13&ndash;16 Mio. &euro;</div>
         </div>
-        <p class="scenario-desc">Self-Storage Unternehmen, regionale Spediteure oder Logistiker mit aktivem Flächengesuch. Strategisches Interesse ermöglicht attraktiveres Pricing als reine Cashflow-Investoren.</p>
+        <p class="scenario-desc">Verkauf einzelner Flurstücke an Eigennutzer und Entwickler. Bauturbo &sect;246e BauGB für Wohnen/geförderten Wohnbau. Hotellerie, gewerbliches Wohnen möglich. Befristet bis Ende 2030.</p>
         <div class="scenario-profile">
           <div class="profile-label">Käuferprofil</div>
-          <div class="profile-list">Self-Storage (z.B. MyPlace, Shurgard) &middot; Spediteure (z.B. Christ Immobilien) &middot; Regionale Firmen mit Expansionsbedarf</div>
+          <div class="profile-list">Projektentwickler (HERECON) &middot; PE-Investor &middot; Bauträger &middot; Kommunale Wohnbaugesellschaften</div>
         </div>
         <div class="scenario-pros-cons">
-          <div class="pro-item">&#10003; <strong>Vorteil:</strong> Aktive Gesuche, strategisches Interesse, attraktiveres Pricing als Bestandshalter</div>
-          <div class="con-item">&#9888; <strong>Nachteil:</strong> Begrenzte Käuferbasis, individuelle Anforderungen</div>
+          <div class="pro-item">&#10003; <strong>Vorteil:</strong> Höchstes Gesamterlöspotenzial, flexibler Ansatz, Bauturbo ermöglicht Wohnnutzung</div>
+          <div class="con-item">&#9888; <strong>Nachteil:</strong> Komplexer Prozess, befristetes Baurecht, mehrere Transaktionen</div>
         </div>
       </div>
     </div>
@@ -749,20 +647,124 @@ radial-gradient(ellipse at 70% 80%,rgba(139,26,26,.06) 0%,transparent 60%);z-ind
       <div class="scenario-panel fade-in">
         <div class="scenario-header">
           <div>
-            <h3 style="font-size:22px;margin-bottom:8px">Mixed-Use Fachmarkt</h3>
-            <div class="scenario-yield">Yield: 10&ndash;18 % IRR</div>
+            <h3 style="font-size:22px;margin-bottom:8px">Eigennutzer / Selfstorage</h3>
+            <div class="scenario-yield">Yield: Strategisch</div>
           </div>
-          <div class="scenario-price">8&ndash;11 Mio. &euro;</div>
+          <div class="scenario-price">6&ndash;8 Mio. &euro;</div>
         </div>
-        <p class="scenario-desc">EG nicht innenstadtrelevanter Fachmarkt, Obergeschosse Serviced Apartments (Longstay) / Integration einer größeren Fitness- und Wellnessfläche (z.B. Konzepte wie Wellnest). Alternativ, sofern baurechtlich möglich, mehrgeschossige Last Mile Logistik, Labore und Gesundheitszentren.</p>
+        <p class="scenario-desc">Self-Storage (MyPlace, Shurgard), regionale Spediteure (Christ Immobilien). Aktive Gesuche: Peter Gross Bau, Reissacher, Dehner Pflanzen.</p>
         <div class="scenario-profile">
           <div class="profile-label">Käuferprofil</div>
-          <div class="profile-list">Fachmarktentwickler &middot; Longstay/Serviced Apartment Betreiber &middot; Gesundheitsimmobilien-Investor</div>
+          <div class="profile-list">Self-Storage &middot; Spediteure &middot; Regionale Firmen &middot; Eigennutzer mit Expansionsbedarf</div>
         </div>
         <div class="scenario-pros-cons">
-          <div class="pro-item">&#10003; <strong>Vorteil:</strong> Diversifiziertes Nutzungsprofil, B27-Frequenz</div>
-          <div class="con-item">&#9888; <strong>Nachteil:</strong> Innenstadtrelevante Nutzungen ausgeschlossen (Stuttgarter Sortimentsliste)</div>
+          <div class="pro-item">&#10003; <strong>Vorteil:</strong> Aktive Gesuche, strategisches Interesse, schnelles Closing</div>
+          <div class="con-item">&#9888; <strong>Nachteil:</strong> Geringeres Pricing, begrenzte Käuferbasis</div>
         </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== SZENARIO A DETAIL ==================== -->
+<section id="szenario-a" style="background:var(--primary)">
+  <div class="section-inner">
+    <div class="section-label fade-in">SZENARIO A &middot; DETAIL</div>
+    <h2 style="font-size:28px;margin-bottom:32px" class="fade-in">Szenario A: Bestandshalter &amp; Cashflow-Investor</h2>
+
+    <div style="display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:start" class="fade-in">
+      <!-- Left Column -->
+      <div>
+        <div style="background:var(--card-bg);border-radius:12px;padding:28px;border:1px solid rgba(170,187,200,.08);margin-bottom:24px">
+          <h3 style="font-size:18px;margin-bottom:16px;color:var(--accent)">Kurzfristig (bis 2027)</h3>
+          <ul class="lage-list">
+            <li>Neuvermietung BUG + Agility (2.337 m&sup2;) bei 8,50&ndash;9,50 &euro;/m&sup2;</li>
+            <li>&rarr; ca. 19.800 &euro;/Monat &rarr; ca. 240.000 &euro;/Jahr zusätzlich</li>
+          </ul>
+        </div>
+        <div style="background:var(--card-bg);border-radius:12px;padding:28px;border:1px solid rgba(170,187,200,.08)">
+          <h3 style="font-size:18px;margin-bottom:16px;color:var(--accent)">Mittelfristig (5 Jahre)</h3>
+          <ul class="lage-list">
+            <li><strong style="color:var(--white)">JET:</strong> Verlängerung 10&ndash;20 J. bei 11&ndash;12 &euro;/m&sup2; &rarr; 11.000&ndash;12.000 &euro;/Mt &rarr; 110.000&ndash;120.000 &euro;/Jahr</li>
+            <li><strong style="color:var(--white)">Reiff:</strong> Neuvermietung bei 10&ndash;11 &euro;/m&sup2; &rarr; 10.000&ndash;11.000 &euro;/Mt &rarr; ~120.000 &euro;/Jahr</li>
+            <li><strong style="color:var(--white)">Lady Fitness:</strong> nur 4,70 &euro;/m&sup2;, nicht marktgerecht, durch Mietvertrag eingeschränkt</li>
+          </ul>
+        </div>
+      </div>
+      <!-- Right Column: Cashflow Uplift -->
+      <div>
+        <div style="background:linear-gradient(135deg,rgba(192,57,43,.12),rgba(139,26,26,.12));border:1px solid rgba(192,57,43,.3);border-radius:12px;padding:36px;text-align:center">
+          <div style="font-size:13px;color:var(--text-light);text-transform:uppercase;letter-spacing:2px;margin-bottom:12px">Cashflow Uplift</div>
+          <div style="display:flex;align-items:center;justify-content:center;gap:20px;flex-wrap:wrap">
+            <div>
+              <div style="font-size:12px;color:var(--text-light);margin-bottom:4px">IST</div>
+              <div style="font-family:'Playfair Display',serif;font-size:28px;font-weight:700;color:var(--text-light)">370.206 &euro;</div>
+            </div>
+            <div style="font-size:32px;color:var(--accent)">&rarr;</div>
+            <div>
+              <div style="font-size:12px;color:var(--accent);margin-bottom:4px">SOLL</div>
+              <div style="font-family:'Playfair Display',serif;font-size:28px;font-weight:700;color:var(--white)">650.000&ndash;730.000 &euro;</div>
+            </div>
+          </div>
+          <p style="margin-top:16px;font-size:14px;color:var(--white);font-weight:500">p.a.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== SZENARIO B DETAIL ==================== -->
+<section id="szenario-b" style="background:var(--gradient-dark)">
+  <div class="section-inner">
+    <div class="section-label fade-in">SZENARIO B &middot; DETAIL</div>
+    <h2 style="font-size:28px;margin-bottom:32px" class="fade-in">Szenario B: Projektentwickler &amp; Developer</h2>
+
+    <div class="fade-in" style="display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-bottom:32px">
+      <div style="background:var(--card-bg);border-radius:12px;padding:28px;border:1px solid rgba(170,187,200,.08)">
+        <h3 style="font-size:18px;margin-bottom:16px;color:var(--accent)">Abriss &amp; Neubau</h3>
+        <ul class="lage-list">
+          <li>21.150 m&sup2; BGF (GRZ 0,7 / GFZ 1,8), 5 VG</li>
+          <li><strong style="color:var(--white)">EG:</strong> Fachmarkt-Einzelhandel (hohe Deckenlasten, Anlieferungszonen)</li>
+          <li><strong style="color:var(--white)">OG 1&ndash;4:</strong> Fachausstellungen, Gewerbe-Lofts, Büro, Handwerkerzentrum</li>
+        </ul>
+      </div>
+      <div style="background:var(--card-bg);border-radius:12px;padding:28px;border:1px solid rgba(192,57,43,.25)">
+        <h3 style="font-size:18px;margin-bottom:16px;color:var(--accent)">Ankermieter (Stuttgarter Liste)</h3>
+        <ul class="lage-list">
+          <li>Sport/Freizeit: Fitness, Wellness, Padel (2.000&ndash;4.000 m&sup2;)</li>
+          <li>Bau-/Gartenfachmarkt oder Sanitär-/Fliesenzentrum</li>
+          <li>Küchenfachmarkt / Möbelhaus</li>
+          <li>Fahrrad-Zentrum (E-Bike + Werkstatt)</li>
+          <li>Mobilitätszentrum, Fachgroßhandel Bodenbeläge/Farben</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== SZENARIO C DETAIL ==================== -->
+<section id="szenario-c" style="background:var(--primary)">
+  <div class="section-inner">
+    <div class="section-label fade-in">SZENARIO C &middot; DETAIL</div>
+    <h2 style="font-size:28px;margin-bottom:32px" class="fade-in">Szenario C: Aufteilung &amp; Bauturbo &sect;246e BauGB</h2>
+
+    <div class="fade-in" style="display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-bottom:32px">
+      <div style="background:var(--card-bg);border-radius:12px;padding:28px;border:1px solid rgba(170,187,200,.08)">
+        <h3 style="font-size:18px;margin-bottom:16px;color:var(--accent)">&sect;246e BauGB (Bauturbo)</h3>
+        <ul class="lage-list">
+          <li>Abweichung vom B-Plan erlaubt (Gewerbe &rarr; Wohnen)</li>
+          <li>Beschleunigtes Verfahren ohne B-Planänderung</li>
+          <li>Befristet bis Ende 2030</li>
+        </ul>
+      </div>
+      <div style="background:var(--card-bg);border-radius:12px;padding:28px;border:1px solid rgba(192,57,43,.25)">
+        <h3 style="font-size:18px;margin-bottom:16px;color:var(--accent)">Bauliches Konzept</h3>
+        <ul class="lage-list">
+          <li><strong style="color:var(--white)">EG:</strong> Gewerbe-Sockel (Stuttgarter Liste) &ndash; Fahrrad-Zentrum, Sanitär-Showroom, Handwerkerhof</li>
+          <li><strong style="color:var(--white)">OG 1&ndash;4:</strong> ca. 12.000&ndash;15.000 m&sup2; Wohnfläche</li>
+          <li>Micro-Living, Business-Apartments</li>
+          <li>Geförderter Wohnraum (Bedingung Bauturbo)</li>
+        </ul>
       </div>
     </div>
   </div>
